@@ -1,4 +1,4 @@
-const BASE_URL = 'https://mechai-backend.delightfulsea-af823488.centralindia.azurecontainerapps.io'
+const BASE_URL = import.meta.env.VITE_API_URL || 'https://mechai-backend.gentlepond-9615c0a0.centralindia.azurecontainerapps.io'
 
 
 export async function login({ user_type, username, password }) {
